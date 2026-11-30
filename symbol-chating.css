@@ -1,0 +1,541 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 15px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#00a9df,#00b5df);
+  color: #172554;
+}
+
+.container {
+  max-width: 850px;
+  margin: 15px auto;
+  padding: 22px;
+  background: white;
+  border-radius: 28px;
+  box-shadow: 0 8px 30px #0002;
+}
+
+h1 {
+  text-align: center;
+  color: #075985;
+  font-size: clamp(27px,5vw,48px);
+  margin: 5px 0;
+}
+
+.subtitle {
+  text-align: center;
+  color: #444;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.tabs,.actions {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.tabs button,.actions button {
+  flex: 1;
+  padding: 14px 6px;
+  border: none;
+  border-radius: 14px;
+  font-size: clamp(14px,3vw,19px);
+  cursor: pointer;
+}
+
+.tabs button {
+  background: #e2e8f0;
+  color: #172554;
+}
+
+.tabs button.active {
+  background: #0284c7;
+  color: white;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 15px 0 8px;
+  font-size: 18px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 115px;
+  padding: 15px;
+  border: 2px solid #dbeafe;
+  border-radius: 15px;
+  font-size: 19px;
+  outline: none;
+  resize: vertical;
+}
+
+#inputText {
+  border-color: #0284c7;
+}
+
+textarea:focus {
+  border-color: #0284c7;
+}
+
+.copy {
+  background: #0284c7;
+  color: white;
+}
+
+.clear {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* =========================
+   CUSTOM RIDMIK STYLE KEYBOARD
+========================= */
+
+.keyboard {
+  margin: 25px -22px -22px;
+  padding: 12px 8px 15px;
+  background: #050505;
+  border-top: 3px solid #a91616;
+  border-radius: 0 0 25px 25px;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.keyboard button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  font-family: Arial,sans-serif;
+}
+
+/* Number row */
+
+.number-row {
+  display: grid;
+  grid-template-columns: repeat(10,minmax(0,1fr));
+  gap: 5px;
+  margin-bottom: 9px;
+}
+
+.number-key {
+  height: 54px;
+  position: relative;
+  background: #1d1d20;
+  color: #f4df35;
+  border-radius: 8px;
+  font-size: 29px;
+}
+
+.number-key small {
+  position: absolute;
+  top: 3px;
+  right: 5px;
+  color: white;
+  font-size: 13px;
+}
+
+/* Letter rows */
+
+.letter-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 9px;
+}
+
+.letter-key {
+  flex: 1;
+  min-width: 0;
+  height: 82px;
+  position: relative;
+  background: #1d1d20;
+  color: #f4df35;
+  border-radius: 9px;
+  font-size: clamp(25px,5vw,39px);
+}
+
+.letter-key .symbol {
+  position: absolute;
+  top: 5px;
+  right: 7px;
+  color: #fff;
+  font-size: clamp(15px,3vw,22px);
+  font-weight: bold;
+}
+
+.letter-key .letter {
+  display: block;
+  margin-top: 15px;
+}
+
+/* Third row */
+
+.row-home {
+  padding: 0 5%;
+}
+
+/* Shift and Backspace row */
+
+.special-row {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 9px;
+}
+
+.special-key {
+  flex: 1.4;
+  height: 91px;
+  background: #ed5700;
+  color: white;
+  border-radius: 10px;
+  font-size: 34px;
+}
+
+.special-row .letter-key {
+  flex: 1;
+  height: 91px;
+}
+
+/* Bottom row: different key widths */
+
+.bottom-row {
+  display: grid;
+  grid-template-columns: 1.12fr .82fr .82fr 3.35fr .82fr 1.12fr;
+  gap: 5px;
+}
+
+.bottom-key {
+  height: 105px;
+  background: #ed5700;
+  color: white;
+  border-radius: 10px;
+  font-size: 27px;
+}
+
+.space-key {
+  background: #1d1d20;
+  color: #c9c34a;
+  font-size: clamp(15px,3.5vw,26px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.space-key span {
+  font-size: 16px;
+}
+
+.lock-key {
+  font-size: 29px;
+}
+
+.lock-key.locked {
+  background: #bd3300;
+}
+
+.keyboard button:active {
+  filter: brightness(1.4);
+  transform: scale(.96);
+}
+
+.keyboard button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.shift-key.active {
+  background: #a93200;
+  box-shadow: inset 0 0 0 3px #ffc08b;
+}
+
+footer {
+  text-align: center;
+  color: #64748b;
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+/* Password screen */
+
+#loginScreen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: linear-gradient(135deg,#0f172a,#075985);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.loginBox {
+  width: 100%;
+  max-width: 380px;
+  background: white;
+  padding: 30px 22px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px #0004;
+}
+
+.lockIcon {
+  font-size: 55px;
+}
+
+.loginBox h2 {
+  color: #075985;
+}
+
+.loginBox p {
+  color: #64748b;
+}
+
+#passwordInput {
+  width: 100%;
+  margin: 15px 0;
+  text-align: center;
+  letter-spacing: 3px;
+}
+
+#loginBtn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #0284c7;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+#loginBtn:disabled {
+  opacity: .6;
+}
+
+#message {
+  min-height: 55px;
+  margin-top: 18px;
+  font-size: 17px;
+  font-weight: bold;
+  line-height: 1.6;
+}
+
+.success { color: #16a34a; }
+.error { color: #dc2626; }
+
+[hidden] {
+  display: none !important;
+}
+
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width:600px) {
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    padding: 4px;
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    margin: 3px auto;
+    border-radius: 17px;
+  }
+
+  h1 {
+    font-size: clamp(23px,6vw,32px);
+  }
+
+  .subtitle {
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  .tabs,
+  .actions {
+    gap: 7px;
+    margin: 10px 0;
+  }
+
+  .tabs button,
+  .actions button {
+    padding: 11px 4px;
+    font-size: 14px;
+    border-radius: 10px;
+  }
+
+  label {
+    font-size: 15px;
+    margin: 10px 0 6px;
+  }
+
+  textarea {
+    min-height: 85px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 11px;
+  }
+
+  /* Keyboard */
+
+  .keyboard {
+    width: calc(100% + 20px);
+    margin: 17px -10px -10px;
+    padding: 7px 4px 9px;
+    border-radius: 0 0 17px 17px;
+  }
+
+  .number-row {
+    gap: 3px;
+    margin-bottom: 6px;
+  }
+
+  .number-key {
+    height: 38px;
+    font-size: 22px;
+    border-radius: 6px;
+  }
+
+  .number-key small {
+    font-size: 10px;
+    top: 2px;
+    right: 3px;
+  }
+
+  .letter-row {
+    gap: 3px;
+    margin-bottom: 6px;
+  }
+
+  .letter-key {
+    height: 57px;
+    font-size: clamp(21px,6vw,29px);
+    border-radius: 6px;
+  }
+
+  .letter-key .symbol {
+    top: 3px;
+    right: 4px;
+    font-size: 12px;
+  }
+
+  .letter-key .letter {
+    margin-top: 12px;
+  }
+
+  .row-home {
+    padding: 0 4%;
+  }
+
+  .special-row {
+    gap: 4px;
+    margin-bottom: 6px;
+  }
+
+  .special-key {
+    height: 65px;
+    font-size: 26px;
+    border-radius: 7px;
+  }
+
+  .special-row .letter-key {
+    height: 65px;
+  }
+
+  /* Unequal bottom key widths */
+
+  .bottom-row {
+    grid-template-columns:
+      1.12fr .82fr .82fr 3.35fr .82fr 1.12fr;
+    gap: 3px;
+  }
+
+  .bottom-key {
+    height: 65px;
+    font-size: 19px;
+    border-radius: 7px;
+  }
+
+  .space-key {
+    font-size: clamp(12px,3.5vw,17px);
+    gap: 3px;
+  }
+
+  .space-key span {
+    font-size: 12px;
+  }
+
+  .lock-key {
+    font-size: 23px;
+  }
+
+  footer {
+    margin-top: 12px;
+    font-size: 11px;
+  }
+}
+
+/* EXTRA SMALL MOBILE */
+
+@media (max-width:360px) {
+
+  .container {
+    padding: 8px;
+  }
+
+  .keyboard {
+    width: calc(100% + 16px);
+    margin-left: -8px;
+    margin-right: -8px;
+    padding-left: 3px;
+    padding-right: 3px;
+  }
+
+  .number-row,
+  .letter-row {
+    gap: 2px;
+  }
+
+  .number-key {
+    height: 34px;
+    font-size: 19px;
+  }
+
+  .letter-key {
+    height: 51px;
+    font-size: 22px;
+  }
+
+  .letter-key .symbol {
+    font-size: 10px;
+  }
+
+  .special-key,
+  .special-row .letter-key {
+    height: 58px;
+  }
+
+  .bottom-key {
+    height: 58px;
+  }
+}
