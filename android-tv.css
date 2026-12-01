@@ -129,10 +129,14 @@ header{
 .card-grid{
     width:100%;
     max-width:1250px;
+    height: 400px;
     margin:auto;
+    padding: 10px;
     display:grid;
     grid-template-columns:repeat(4,1fr);
     gap:20px;
+    overflow-y: scroll;
+    border: 2px solid red;
 }
 
 .card{
