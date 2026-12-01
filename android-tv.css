@@ -14,7 +14,7 @@ body{
 
 .dashboard{
     min-height:100vh;
-    padding:20px 25px 70px;
+    padding: 0px 25px 70px;
     outline:none;
     background:
         radial-gradient(circle at 50% 10%,rgba(0,100,255,.20),transparent 35%),
@@ -129,7 +129,7 @@ header{
 .card-grid{
     width:100%;
     max-width:1250px;
-    height: 400px;
+    height: 600px;
     margin:auto;
     padding: 10px;
     display:grid;
@@ -298,7 +298,6 @@ header{
   opacity: .6;
 
   z-index: 0;
-}
 }
 
 /* MODAL */
