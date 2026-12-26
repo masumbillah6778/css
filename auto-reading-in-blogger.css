@@ -1,0 +1,149 @@
+
+@import url('https://masumbillah6778.github.io/fonts/bangla/bangla-custom-font.css');
+
+.reader,
+.reader * {
+  box-sizing: border-box;
+}
+
+.reader {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  height: 400px;
+  margin: 0 auto;
+  overflow: hidden;
+  color: #fff;
+  font-family: sans-serif;
+
+  background:
+    linear-gradient(rgba(0, 35, 90, 0.72), rgba(0, 10, 45, 0.82)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e")
+    center center / cover no-repeat;
+
+  padding: 20px 15px 65px;
+  border-radius: 10px;
+}
+
+/* Heading */
+.reader h1 {
+  font-family: 'solaiman-lipi';
+  text-align: center;
+  margin: 0 0 20px;
+  color: #fff;
+}
+
+.reader h2 {
+  font-family: 'solaiman-lipi';
+  text-align: center;
+  margin: 0 0 20px;
+  color: yellow;
+}
+
+/* Scrollable text */
+.reader .read-text {
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  font-family: 'solaiman-lipi';
+  font-size: 20px;
+  line-height: 1.9;
+  text-align: justify;
+  overflow-wrap: break-word;
+  white-space: normal;
+  scrollbar-width: thin;
+  scrollbar-color: #ffeb3b transparent;
+  padding-bottom: 10px;
+}
+
+.reader .read-text::-webkit-scrollbar {
+  width: 4px;
+}
+
+.reader .read-text::-webkit-scrollbar-thumb {
+  background: #ffeb3b;
+  border-radius: 10px;
+}
+
+/* Active sentence */
+.reader .sentence {
+  transition: background 0.2s;
+  border-radius: 4px;
+}
+
+.reader .sentence.active {
+  color: #111;
+  background: #ffeb3b;
+  box-shadow: 0 0 8px rgba(255, 235, 59, 0.5);
+}
+
+/* Play button */
+.reader .play-button {
+  position: absolute;
+  right: 15px;
+  bottom: 48px;
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 50%;
+  background: #087cff;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+}
+
+.reader .play-button:active {
+  transform: scale(0.94);
+}
+
+/* Progress panel */
+.reader .progress-panel {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 36px;
+  background: red;
+  overflow: hidden;
+  z-index: 9;
+}
+
+.reader .progress-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0%;
+  background: yellow;
+  transition: width 0.3s ease;
+}
+
+.reader .progress-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: 'solaiman-lipi';
+  font-size: 16px;
+  font-weight: bold;
+  z-index: 2;
+  text-shadow: 0 1px 3px #600;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .reader {
+    height: 400px;
+    padding: 15px 12px 65px;
+    border-radius: 8px;
+  }
+
+  .reader .read-text {
+    font-size: 19px;
+    line-height: 1.9;
+  }
+}
