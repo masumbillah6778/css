@@ -57,7 +57,7 @@
 }
 
 .reader .read-text::-webkit-scrollbar {
-  width: 4px;
+  idth: 4px;
 }
 
 .reader .read-text::-webkit-scrollbar-thumb {
