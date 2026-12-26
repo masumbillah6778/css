@@ -17,8 +17,7 @@
   font-family: sans-serif;
 
   background:
-    linear-gradient(rgba(0, 35, 90, 0.72), rgba(0, 10, 45, 0.82)),
-    url("https://masumbillah6778.github.io/image/shirina.jpg")
+    background-image: ('https://masumbillah6778.github.io/image/shirina.jpg')
     center center / cover no-repeat;
 
   padding: 20px 15px 65px;
