@@ -542,7 +542,7 @@
 @media(max-width:500px){
 
   .reader{
-    padding: 7px;
+    padding: 0px;
   }
 
   .header{
