@@ -429,7 +429,7 @@
 
 /* BOTTOM PROGRESS */
 
-.progress-panel{
+.progress-panel {
   flex-shrink:0;
   min-height:20px;
   background: green;
@@ -443,6 +443,7 @@
   overflow:hidden;
   margin-bottom:0;
   border: 2px solid black;
+  border-radius: 0px;
 }
 
 .progress-fill{
@@ -537,7 +538,7 @@
 
 
 
-/*================== SMALL SCREEN ========================*/
+/*================== MOBILE SCREEN ========================*/
 
 @media(max-width:500px){
 
@@ -645,7 +646,7 @@
     min-height: 50px;
     padding:7px;
     gap:7px;
-    border-radius:22px;
+    border-radius: 0px;
     margin-bottom:7px;
   }
 
