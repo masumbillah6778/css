@@ -68,19 +68,19 @@
   text-align:center;
 }
 
-.heading h1{
+.heading h3{
   font-size:clamp(23px,5vw,48px);
   color:#e60000;
   line-height:1.3;
   font-weight:bold;
 }
 
-.heading h1 span{
+.heading h3 span{
   color:#078d32;
   font-size:.55em;
 }
 
-.heading h2{
+.heading h4{
   color:#1875dc;
   font-size:clamp(19px,3.5vw,34px);
 }
