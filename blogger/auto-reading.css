@@ -610,31 +610,23 @@
     -webkit-overflow-scrolling: touch;
   }
 
-}
+  /* মোট সময় */
 
-/* মোট সময় */
+  .audio-panel .total-time-display {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+    margin-left: 5px;
+  }
 
-.audio-panel .total-time-display {
-  flex: 0 0 auto;
-  white-space: nowrap;
-  font-size: 12px;
-  font-variant-numeric: tabular-nums;
-  text-align: center;
-  margin-left: 5px;
-}
+  /* প্রগ্রেস বার */
 
-/* প্রগ্রেস বার */
-
-.audio-panel .audio-progress {
-  flex: 1 1 auto;
-  min-width: 20px;
-}
-
-/* Paragraph */
-.text-content p {
-  margin: 0;
-  font-weight: 600;
-}
+  .audio-panel .audio-progress {
+    flex: 1 1 auto;
+    min-width: 20px;
+  }
 
   .read-text{
     font-size: 20px;
