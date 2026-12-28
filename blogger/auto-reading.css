@@ -16,10 +16,8 @@
   overflow: hidden;
   color: black;
   font-family: sans-serif;
-  padding: 20px 15px 65px;
   border-radius: 10px;
-
-  padding:10px 14px 0;
+  padding: 0px;
   display:flex;
   flex-direction:column;
 }
