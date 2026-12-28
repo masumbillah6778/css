@@ -460,7 +460,75 @@
   z-index:1;
 }
 
+/*================== Play Button ===================*/
+  
+.text .sticky-button {
+  bottom: 100px;
+  right: 100px;
+  z-index: 9999;
+  position: sticky;
+  float: right;
+  cursor: pointer;
+}
+  
+.play {
+  background: black;
+  width: 100px;
+  height: 100px;
+  margin-bottom: 300px;
+  margin-left: 540px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 50%;
+  box-shadow: 2px 2px 5px Red, -2px -2px 5px Green;
+}
+  
+.sticky-button a {
+  color: yellow;
+  padding: 10px;
+  font-size: 20px;
+}
+  
+  
+  
+  
+  
+  
+  
+/*================= Next & Preview Button ==============*/
+  
+.next-preview-button {
+  background: -webkit-linear-gradient(110deg, green 33%, rgba(0, 0, 0, 0) 33%), -webkit-linear-gradient(110deg, red 66%, green 66%);
+  width: 93%;
+  height: 50px;
+  margin: 10px auto;
+  overflow: hidden;
+  box-shadow: 2px 2px 5px Red, -2px -2px 5px Green;
+  border-radius: 50px;
+  z-index: 9999;
+}
 
+.next-preview-button a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 20px;
+}
+  
+  
+.next-preview-button a.left {
+  background-color: #04AA6D;
+  color: white;
+  float: left;
+}
+
+.next-preview-button a.right {
+  background-color: #04AA6D;
+  color: white;
+  float: right;
+}
 
 
 
